@@ -76,9 +76,21 @@ These rules are implemented in `tools/aggregate_r2a.py`. It reproduces `tools/ag
 ```
 352fc39b7b4adca9cbf9a17998fe5c70ab1a943ce7368387bf0885310a054b24  tools/aggregate_r2a.py
 74fa3d1dd7c0843fab3cd3fb9bce3356870368015eb227eb39619629ef894330  tools/adjudicate_r2.py
+4066a789c86915b7c00ac6ee826b418f089884188751f740ca4cecee97ee1776  tools/report_r2.py
+1e5a265af6e56b48dccfac251d270cdd530c20b54ae0f35908c3749202bf8377  tools/run_r2_c_post.sh
 ```
 
-The `batch2` command was added and tested on a scratch copy with made-up C scores before these hashes were taken. It appends the new cases, adds blank `decisions.csv` rows, and is idempotent. At signing, recheck these hashes with `shasum -a 256`; they must match.
+- **`adjudicate_r2.py batch2`:** added and tested on a scratch copy with made-up C scores before these hashes were taken. It appends the new cases, adds blank `decisions.csv` rows, and is idempotent.
+- **`report_r2.py`:** the results report, written 2026-11-20 before any C result existed.
+  - It writes `REPORT_r2_n<N>.md` and figures at every stage: baseline-only, controls-first probe, and final.
+  - The verdict paragraphs are fixed text, chosen by the computed verdict.
+  - Tested on a scratch copy with made-up C results at every stage, with both D2 options and all three n.
+- **`run_r2_c_post.sh ROOT IDS N D2`:** the steps after C runs, all on the laptop:
+  1. `score.py` and `plausible.py` for C;
+  2. adjudication batch 2 and its case folders;
+  3. the index;
+  4. the report.
+- **At signing,** recheck these hashes with `shasum -a 256`; they must match.
 
 ## 5. Sign-off (Joe)
 
