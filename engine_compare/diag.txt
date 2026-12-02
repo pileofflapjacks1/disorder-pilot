@@ -1,0 +1,4 @@
+2312872 | absences kept by the pipeline 57 | without them: n 959 vs SHELXL 959 | R1 0.0134 vs 0.0139 | wR2 0.0403 vs 0.0421 | GooF 1.094 vs 1.150 | merged non-absent in range 959, I<0 0
+2312394 | absences kept by the pipeline 19 | without them: n 3672 vs SHELXL 3672 | R1 0.0294 vs 0.0291 | wR2 0.0680 vs 0.0682 | GooF 1.074 vs 1.094 | merged non-absent in range 3672, I<0 31
+2312383 | absences kept by the pipeline 0 | without them: n 2131 vs SHELXL 2131 | R1 0.0361 vs 0.0362 | wR2 0.1007 vs 0.1010 | GooF 1.054 vs 1.065 | merged non-absent in range 2132, I<0 41
+2312424 | absences kept by the pipeline 180 | without them: n 2605 vs SHELXL 2885 | R1 0.0546 vs 0.0542 | wR2 0.1579 vs 0.1571 | GooF 1.057 vs 0.977 | merged non-absent in range 2885, I<0 280
