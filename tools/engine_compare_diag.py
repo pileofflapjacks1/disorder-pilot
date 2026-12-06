@@ -10,6 +10,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import xtal_lib as X
 from iotbx.shelx import hklf
 root, scratch = sys.argv[1], sys.argv[2]
+# Input source: ENGINE_SRC=work (default; deposited files in work/<id>) or tasks (tasks/<id>/truth.res, the deposited
+# model, and tasks/<id>/input/data.hkl, as the benchmark's reference refinement uses them).
+SRC = os.environ.get('ENGINE_SRC', 'work'); assert SRC in ('work', 'tasks')
+MODEL = lambda i: '%s/work/%s/model.res' % (root, i) if SRC == 'work' else '%s/tasks/%s/truth.res' % (root, i)
+HKL = lambda i: '%s/work/%s/data.hkl' % (root, i) if SRC == 'work' else '%s/tasks/%s/input/data.hkl' % (root, i)
 orig = X.load_obs
 
 
@@ -20,7 +25,7 @@ def no_absent(res_text, hkl_path, cs, wl):
 
 for i in sys.argv[3:]:
     s = json.load(open('%s/engine_compare/%s/compare.json' % (root, i)))['shelxl']
-    text = open('%s/work/%s/model.res' % (root, i)).read(); hkl = '%s/work/%s/data.hkl' % (root, i)
+    text = open(MODEL(i)).read(); hkl = HKL(i)
     X.load_obs = orig; r0 = X.refine(text, hkl, scratch + '/_d.res', cycles=60)
     absent = int(sum(r0.obs.sys_absent_flags().data()))
     X.load_obs = no_absent; r = X.refine(text, hkl, scratch + '/_d.res', cycles=60)

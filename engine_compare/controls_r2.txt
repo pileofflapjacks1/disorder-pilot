@@ -1,0 +1,21 @@
+2241211 DIFFERS | R1 0.0327 vs 0.0323 | wR2 0.0736 vs 0.0734 | GooF 1.044 vs 1.020 | coords 100% adps 100% within 3 su | occ None | {'stats': False}
+2242238 AGREES | R1 0.0558 vs 0.0555 | wR2 0.1507 vs 0.1512 | GooF 1.044 vs 1.037 | coords 100% adps 100% within 3 su | occ None | {}
+2242314 AGREES | R1 0.0397 vs 0.0408 | wR2 0.0954 vs 0.0984 | GooF 1.078 vs 1.067 | coords 100% adps 100% within 3 su | occ None | {}
+2242356 AGREES | R1 0.0381 vs 0.0386 | wR2 0.1022 vs 0.1041 | GooF 1.049 vs 1.036 | coords 100% adps 100% within 3 su | occ None | {}
+2241958 AGREES | R1 0.0301 vs 0.0297 | wR2 0.0829 vs 0.0823 | GooF 1.034 vs 1.020 | coords 100% adps 100% within 3 su | occ None | {}
+2242439 DIFFERS | R1 0.0241 vs 0.0243 | wR2 0.0637 vs 0.0653 | GooF 1.064 vs 1.034 | coords 100% adps 100% within 3 su | occ None | {'stats': False}
+2242750 AGREES | R1 0.0469 vs 0.0476 | wR2 0.1327 vs 0.1346 | GooF 1.018 vs 1.012 | coords 100% adps 100% within 3 su | occ None | {}
+2242885 AGREES | R1 0.0397 vs 0.0387 | wR2 0.0896 vs 0.0861 | GooF 1.030 vs 1.029 | coords 100% adps 100% within 3 su | occ None | {}
+2242258 AGREES | R1 0.0417 vs 0.0415 | wR2 0.0898 vs 0.0923 | GooF 1.060 vs 1.048 | coords 100% adps 100% within 3 su | occ None | {}
+2241174 DIFFERS | R1 0.0212 vs 0.0209 | wR2 0.0556 vs 0.0548 | GooF 1.153 vs 1.088 | coords 100% adps 100% within 3 su | occ None | {'stats': False}
+2243179 AGREES | R1 0.0558 vs 0.0560 | wR2 0.1472 vs 0.1482 | GooF 1.003 vs 0.998 | coords 100% adps 100% within 3 su | occ None | {}
+2240584 DIFFERS | R1 0.0509 vs 0.0526 | wR2 0.1429 vs 0.1471 | GooF 1.088 vs 1.110 | coords 100% adps 100% within 3 su | occ None | {'stats': False}
+2312869 DIFFERS | R1 0.0368 vs 0.0396 | wR2 0.1144 vs 0.1200 | GooF 1.168 vs 1.209 | coords 100% adps 100% within 3 su | occ None | {'stats': False}
+2241198 AGREES | R1 0.0517 vs 0.0516 | wR2 0.1415 vs 0.1410 | GooF 1.044 vs 1.034 | coords 100% adps 100% within 3 su | occ None | {}
+2243425 DIFFERS | R1 0.0183 vs 0.0184 | wR2 0.0395 vs 0.0394 | GooF 1.054 vs 1.017 | coords 100% adps 96% within 3 su | occ None | {'stats': False}
+2241559 AGREES | R1 0.0576 vs 0.0578 | wR2 0.1265 vs 0.1278 | GooF 1.022 vs 1.028 | coords 100% adps 100% within 3 su | occ None | {}
+2241546 AGREES | R1 0.0646 vs 0.0646 | wR2 0.1754 vs 0.1752 | GooF 0.931 vs 0.930 | coords 100% adps 100% within 3 su | occ None | {}
+2241613 AGREES | R1 0.0522 vs 0.0515 | wR2 0.1186 vs 0.1194 | GooF 1.160 vs 1.160 | coords 100% adps 100% within 3 su | occ None | {}
+2241286 DIFFERS | R1 0.0416 vs 0.0425 | wR2 0.1008 vs 0.1090 | GooF 1.055 vs 1.138 | coords 100% adps 100% within 3 su | occ None | {'stats': False}
+2312967 AGREES | R1 0.0258 vs 0.0256 | wR2 0.0599 vs 0.0594 | GooF 1.028 vs 1.011 | coords 100% adps 99% within 3 su | occ None | {}
+2313070 DIFFERS | R1 0.0268 vs 0.0281 | wR2 0.0672 vs 0.0708 | GooF 1.059 vs 1.108 | coords 100% adps 100% within 3 su | occ None | {'stats': False}

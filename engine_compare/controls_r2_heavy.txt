@@ -1,0 +1,2 @@
+2243425 PT1 max |dU|/su: pipeline 3.8 | SHELXL merged data 4.8 | merged + SHELXL dispersion 0.5
+2312967 PB1 max |dU|/su: pipeline 7.9 | SHELXL merged data 9.3 | merged + SHELXL dispersion 1.0

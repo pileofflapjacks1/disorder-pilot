@@ -1,7 +1,7 @@
 
 TITL AHO150019 in C222(1)
     s.res
-    created by SHELXL-2025/1 at 20:52:02 on 01-Dec-2026
+    created by SHELXL-2025/1 at 09:08:55 on 06-Dec-2026
 CELL 0.6889 4.8791 22.049 28.256 90 90 90
 ZERR 4      0.0010  0.005  0.006  0  0  0
 LATT -7
@@ -131,7 +131,7 @@ HKLF 4
 
 
 REM  AHO150019 in C222(1)
-REM wR2 = 0.0682, GooF = S = 1.094, Restrained GooF = 1.094 for all data
+REM wR2 = 0.0682, GooF = S = 1.095, Restrained GooF = 1.095 for all data
 REM R1 = 0.0291 for 3409 Fo > 4sig(Fo) and 0.0329 for all 3672 data
 REM 245 parameters refined using 6 restraints
 

@@ -1,0 +1,1738 @@
+
+ +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ +  SHELXL -  CRYSTAL STRUCTURE REFINEMENT  -   MULTI-CPU VERSION  +
+ +  Copyright(C) George M. Sheldrick 1993-2025     Version 2025/1  +
+ +  s                          started at 09:10:50 on 06-Dec-2026  +
+ +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+ Command line parameters: s -a50000 -b3000 -c624 -g0 -m0 -t4
+
+ -a sets the approximate maximum number of atoms including hydrogens.
+ -b sets the maximum number of full-matrix parameters (not used by CGLS).
+ For example -b9000 allows refinement of 1000 anisotropic atoms or 3000
+ with BLOC 1. For a 32-bit version, -b times the square root of the
+ number of threads should not exceed about 65500. -c sets the reflection
+ buffer size. This depends on the CPU cache size but will rarely
+ need changing.
+
+ -g sets the number of reflection groups used for calculating R_complete,
+ This must be greater than 1 but not greater than the total number of
+ reflections for refinement. -m sets the current reflection group number.
+ This may not be less than 1 nor greater than the number set by -g. These
+ command line flags override other ways of defining free-R reflections.
+ The -m value is also used as a seed for the WIGL pseudo-random shifts.
+
+ -t sets the number of threads, otherwise it is set to the apparent
+ number of CPUs. For optimal performance on hyperthreading systems,
+ -t should be set to a little more than half the number of CPUs;
+ e.g. -t4 or -t5 for an Intel i7 processor.
+
+ Running  4 threads on  4 processors
+
+     shelx.res created by SHELXL-2014/7
+ TITL task
+ CELL  0.71073    6.8087   11.8568   15.2562    67.473    81.663    89.824
+ ZERR        2    0.0002    0.0005    0.0006     0.002     0.002     0.003
+ LATT   1
+ SFAC  C  H Cl  F  N  O
+ UNIT    38   34   6  12   4   6
+
+ V =     1123.77     F(000) =     548.0     Mu =   0.48 mm-1      Cell Wt =     1083.39    Rho =  1.601
+
+ DFIX 0.84 0.01 O1 H1
+ DFIX 0.88 0.01 N2 H2 N2 H3
+ OMIT   1   0   1
+ OMIT   1   0   0
+ WGHT    0.069500    0.590600
+ L.S. 30
+ ACTA
+ FVAR       0.58666
+ F1 4 -0.228800 -0.001704 1.004869 11.00000 0.03241 0.04012 0.02862 =
+     -0.00059 -0.00295 0.00429
+ F2 4 -0.382886 0.051579 0.882977 11.00000 0.02993 0.05736 0.03201 =
+     -0.01943 -0.00339 -0.00631
+ F3 4 -0.364867 0.170171 0.958623 11.00000 0.03519 0.04352 0.03430 =
+     -0.01559 0.00285 0.00933
+ F4 4 0.166441 0.314061 1.017125 11.00000 0.06346 0.04297 0.02684 =
+     -0.01604 -0.01309 0.00745
+ F5 4 0.040123 0.460087 0.910795 11.00000 0.06565 0.04033 0.03586 =
+     -0.02082 -0.00897 0.02239
+ F6 4 0.328578 0.486951 0.943769 11.00000 0.07697 0.05244 0.06387 =
+     -0.04354 -0.00202 -0.01288
+ O1 6 0.140084 0.035033 0.640741 11.00000 0.03277 0.03476 0.02982 =
+     -0.01744 -0.01379 0.00808
+ H1 2 0.058082 0.084381 0.614532 11.00000 -1.50000
+ N1 5 0.020034 0.233308 0.882571 11.00000 0.02952 0.02470 0.02297 =
+     -0.00884 -0.00697 0.00725
+ N2 5 0.514168 -0.049396 0.638995 11.00000 0.03040 0.02379 0.02268 =
+     -0.01182 -0.00585 0.00215
+ H2 2 0.419539 -0.083562 0.621931 11.00000 -1.20000
+ H3 2 0.564981 0.011731 0.585775 11.00000 -1.20000
+ C1 1 -0.069896 0.151083 0.862365 11.00000 0.02738 0.02590 0.02040 =
+     -0.00723 -0.00625 0.00686
+ C2 1 0.007040 0.105840 0.792547 11.00000 0.02810 0.02470 0.02433 =
+     -0.00968 -0.00764 0.00322
+ AFIX  43
+ H4 2 -0.068669 0.047130 0.781083 11.00000 -1.20000
+ AFIX   0
+ C3 1 0.193026 0.147545 0.741091 11.00000 0.02921 0.02022 0.01995 =
+     -0.00678 -0.00588 0.00438
+ C4 1 0.299311 0.237067 0.760198 11.00000 0.02903 0.01874 0.02159 =
+     -0.00596 -0.00664 0.00520
+ C5 1 0.494070 0.286379 0.713036 11.00000 0.03240 0.02309 0.02577 =
+     -0.00730 -0.00229 0.00233
+ AFIX  43
+ H5 2 0.558473 0.261386 0.664463 11.00000 -1.20000
+ AFIX   0
+ C6 1 0.589159 0.369006 0.736763 11.00000 0.03463 0.02309 0.03559 =
+     -0.00618 -0.00243 -0.00298
+ AFIX  43
+ H6 2 0.719526 0.400551 0.704776 11.00000 -1.20000
+ AFIX   0
+ C7 1 0.496727 0.408526 0.808291 11.00000 0.04327 0.02096 0.03807 =
+     -0.00924 -0.01228 -0.00116
+ AFIX  43
+ H7 2 0.565712 0.465630 0.824407 11.00000 -1.20000
+ AFIX   0
+ C8 1 0.308410 0.364918 0.854405 11.00000 0.04158 0.02076 0.02691 =
+     -0.00937 -0.00835 0.00415
+ C9 1 0.204354 0.277562 0.831880 11.00000 0.03101 0.02034 0.02198 =
+     -0.00724 -0.00732 0.00515
+ C10 1 -0.263068 0.094185 0.927130 11.00000 0.03010 0.03122 0.02394 =
+     -0.01027 -0.00679 0.00661
+ C11 1 0.209789 0.406073 0.931008 11.00000 0.05323 0.02777 0.03328 =
+     -0.01621 -0.00923 0.00287
+ C12 1 0.283659 0.094610 0.669256 11.00000 0.02744 0.02525 0.01953 =
+     -0.00941 -0.00562 0.00325
+ AFIX  13
+ H8 2 0.357460 0.161505 0.611277 11.00000 -1.20000
+ AFIX   0
+ C13 1 0.427937 -0.003367 0.714429 11.00000 0.02842 0.02402 0.02057 =
+     -0.01169 -0.00496 0.00322
+ AFIX  13
+ H9 2 0.538017 0.036089 0.731467 11.00000 -1.20000
+ AFIX   0
+ C14 1 0.668995 -0.140524 0.670497 11.00000 0.03053 0.03117 0.03735 =
+     -0.01737 -0.00616 0.00720
+ AFIX  23
+ H10 2 0.783308 -0.101352 0.683610 11.00000 -1.20000
+ H11 2 0.717509 -0.169285 0.618694 11.00000 -1.20000
+ AFIX   0
+ C15 1 0.580542 -0.248479 0.760664 11.00000 0.03602 0.02572 0.03824 =
+     -0.01214 -0.00942 0.00591
+ AFIX  23
+ H12 2 0.685908 -0.305065 0.784071 11.00000 -1.20000
+ H13 2 0.477436 -0.293462 0.745176 11.00000 -1.20000
+ AFIX   0
+ C16 1 0.488180 -0.206278 0.839634 11.00000 0.04252 0.02591 0.02890 =
+     -0.00634 -0.01022 0.00543
+ AFIX  23
+ H14 2 0.423278 -0.277585 0.895687 11.00000 -1.20000
+ H15 2 0.593962 -0.170089 0.860658 11.00000 -1.20000
+ AFIX   0
+ C17 1 0.335039 -0.111813 0.803641 11.00000 0.03610 0.02724 0.02251 =
+     -0.00766 -0.00534 0.00561
+ AFIX  23
+ H16 2 0.222974 -0.150256 0.788318 11.00000 -1.20000
+ H17 2 0.281865 -0.082919 0.854812 11.00000 -1.20000
+ AFIX   0
+ Cl1 3 0.914397 0.342653 0.305955 11.00000 0.04395 0.06940 0.02412 =
+     -0.01140 -0.00197 0.00446
+ Cl2 3 1.105993 0.358549 0.456153 11.00000 0.05726 0.05189 0.05099 =
+     -0.00329 -0.02046 -0.02450
+ Cl3 3 0.706460 0.442045 0.436184 11.00000 0.08195 0.02978 0.05814 =
+     -0.01453 -0.00816 0.01966
+ O2 6 0.647064 0.160185 0.466521 11.00000 0.04143 0.04233 0.03452 =
+     -0.02384 -0.00393 -0.00463
+ O3 6 0.823595 0.161975 0.577895 11.00000 0.03354 0.03593 0.02966 =
+     -0.00445 -0.00835 0.00209
+ C18 1 0.774956 0.204008 0.496322 11.00000 0.02602 0.02505 0.02935 =
+     -0.01450 -0.00185 0.00456
+ C19 1 0.875898 0.330936 0.426222 11.00000 0.03794 0.03015 0.02653 =
+     -0.00879 -0.00792 0.00273
+ HKLF 4
+
+
+
+ Covalent radii and connectivity table for  task                                                                       
+ C      0.770
+ H      0.320
+ CL     0.990
+ F      0.640
+ N      0.700
+ O      0.660
+
+ F1 - C10
+ F2 - C10
+ F3 - C10
+ F4 - C11
+ F5 - C11
+ F6 - C11
+ O1 - C12
+ N1 - C1 C9
+ N2 - C13 C14
+ C1 - N1 C2 C10
+ C2 - C3 C1
+ C3 - C2 C4 C12
+ C4 - C5 C3 C9
+ C5 - C6 C4
+ C6 - C5 C7
+ C7 - C8 C6
+ C8 - C7 C9 C11
+ C9 - N1 C4 C8
+ C10 - F3 F2 F1 C1
+ C11 - F5 F4 F6 C8
+ C12 - O1 C3 C13
+ C13 - N2 C17 C12
+ C14 - N2 C15
+ C15 - C14 C16
+ C16 - C17 C15
+ C17 - C13 C16
+ Cl1 - C19
+ Cl2 - C19
+ Cl3 - C19
+ O2 - C18
+ O3 - C18
+ C18 - O2 O3 C19
+ C19 - C18 Cl2 Cl1 Cl3
+
+
+    23635  Reflections read, of which       7  rejected
+
+  -8 =< h =<  8,    -15 =< k =< 15,    -19 =< l =< 19,   Max. 2-theta =   54.86
+
+        0  Systematic absence violations (I>3sig(I)) before merging
+
+        1  Inconsistent equivalents
+
+     5114  Unique reflections, of which       0  suppressed
+
+ R(int) = 0.0548     R(sigma) = 0.0385      Friedel opposites merged
+
+ Maximum memory for data reduction =     2484 /    50664
+
+
+ Reflection statistics for all twin components combined (TWST 0 set)
+ Number of data for d > 0.771A (CIF: max) and d > 0.833A (CIF: full)
+ (ignoring systematic absences):
+ Unique reflections found (point group)       5114    4065
+ Unique reflections possible (point group)    5140    4073
+ Unique reflections found (Laue group)        5114    4065
+ Unique reflections possible (Laue group)     5140    4073
+
+
+ Default effective X-H and X-D distances for T =   20.0C 
+ AFIX m =    1     2     3     4   4[N]  3[N]  15[B]  8[O]   9   9[N]   16
+ d(X-H) =  0.98  0.97  0.96  0.93  0.86  0.89  1.10  0.82  0.93  0.86  0.93
+
+ Note that these distances are chosen to give the best fit to the X-ray data
+ and so avoid the introduction of systematic error.  The true internuclear
+ distances are longer and do not vary with temperature!  The apparent
+ variation with temperature is caused by libration.
+
+
+ Least-squares cycle   1   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1328 before cycle   1 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle    1
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0031  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58652     0.00118    -0.121    OSF
+
+ Mean shift/esd =   0.035  Maximum =     0.209 for   x  C17      
+
+ Max. shift = 0.002 A for H2        Max. dU = 0.000 for F1         
+
+
+ Least-squares cycle   2   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle   2 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle    2
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0031  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118    -0.033    OSF
+
+ Mean shift/esd =   0.013  Maximum =     0.079 for   x  C17      
+
+ Max. shift = 0.001 A for H2        Max. dU = 0.000 for O3         
+
+
+ Least-squares cycle   3   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle   3 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle    3
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0031  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.001  Maximum =     0.005 for  U11 Cl3      
+
+ Max. shift = 0.000 A for H1        Max. dU = 0.000 for C15        
+
+
+ Least-squares cycle   4   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle   4 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle    4
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.001    OSF
+
+ Mean shift/esd =   0.000  Maximum =     0.001 for  OSF          
+
+ Max. shift = 0.000 A for H1        Max. dU = 0.000 for C10        
+
+
+ Least-squares cycle   5   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle   5 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle    5
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.001    OSF
+
+ Mean shift/esd =   0.000  Maximum =     0.001 for  OSF          
+
+ Max. shift = 0.000 A for H1        Max. dU = 0.000 for C3         
+
+
+ Least-squares cycle   6   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle   6 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle    6
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =    -0.001 for   z  F1       
+
+ Max. shift = 0.000 A for H1        Max. dU = 0.000 for F6         
+
+
+ Least-squares cycle   7   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle   7 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle    7
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =    -0.001 for   z  F1       
+
+ Max. shift = 0.000 A for C2        Max. dU = 0.000 for C12        
+
+
+ Least-squares cycle   8   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle   8 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle    8
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =    -0.001 for   z  F1       
+
+ Max. shift = 0.000 A for H3        Max. dU = 0.000 for O1         
+
+
+ Least-squares cycle   9   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle   9 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle    9
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =    -0.001 for   z  F1       
+
+ Max. shift = 0.000 A for H2        Max. dU = 0.000 for C6         
+
+
+ Least-squares cycle  10   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  10 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   10
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =    -0.001 for   z  F1       
+
+ Max. shift = 0.000 A for H2        Max. dU = 0.000 for O1         
+
+
+ Least-squares cycle  11   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  11 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   11
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =    -0.001 for   z  F1       
+
+ Max. shift = 0.000 A for H1        Max. dU = 0.000 for C7         
+
+
+ Least-squares cycle  12   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  12 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   12
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =    -0.001 for   z  F1       
+
+ Max. shift = 0.000 A for H2        Max. dU = 0.000 for C19        
+
+
+ Least-squares cycle  13   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  13 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   13
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =    -0.001 for   z  F1       
+
+ Max. shift = 0.000 A for H1        Max. dU = 0.000 for F4         
+
+
+ Least-squares cycle  14   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  14 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   14
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =    -0.001 for   z  F1       
+
+ Max. shift = 0.000 A for H3        Max. dU = 0.000 for O3         
+
+
+ Least-squares cycle  15   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  15 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   15
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =    -0.001 for   z  F1       
+
+ Max. shift = 0.000 A for H1        Max. dU = 0.000 for C7         
+
+
+ Least-squares cycle  16   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  16 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   16
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =    -0.001 for   z  F1       
+
+ Max. shift = 0.000 A for H3        Max. dU = 0.000 for C8         
+
+
+ Least-squares cycle  17   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  17 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   17
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =    -0.001 for   z  F1       
+
+ Max. shift = 0.000 A for F6        Max. dU = 0.000 for F4         
+
+
+ Least-squares cycle  18   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  18 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   18
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =    -0.001 for   z  F1       
+
+ Max. shift = 0.000 A for H2        Max. dU = 0.000 for O2         
+
+
+ Least-squares cycle  19   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  19 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   19
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =    -0.001 for   z  F1       
+
+ Max. shift = 0.000 A for H1        Max. dU = 0.000 for C7         
+
+
+ Least-squares cycle  20   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  20 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   20
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =    -0.001 for   z  F1       
+
+ Max. shift = 0.000 A for F1        Max. dU = 0.000 for C6         
+
+
+ Least-squares cycle  21   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  21 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   21
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =     0.000 for   x  Cl2      
+
+ Max. shift = 0.000 A for H1        Max. dU = 0.000 for C7         
+
+
+ Least-squares cycle  22   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  22 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   22
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =     0.001 for   z  F1       
+
+ Max. shift = 0.000 A for F1        Max. dU = 0.000 for C11        
+
+
+ Least-squares cycle  23   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  23 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   23
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =     0.000 for   x  Cl2      
+
+ Max. shift = 0.000 A for H1        Max. dU = 0.000 for C7         
+
+
+ Least-squares cycle  24   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  24 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   24
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =    -0.001 for   z  F1       
+
+ Max. shift = 0.000 A for F1        Max. dU = 0.000 for C10        
+
+
+ Least-squares cycle  25   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  25 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   25
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =     0.000 for   x  Cl2      
+
+ Max. shift = 0.000 A for H1        Max. dU = 0.000 for C7         
+
+
+ Least-squares cycle  26   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  26 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   26
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =     0.001 for   z  F1       
+
+ Max. shift = 0.000 A for F1        Max. dU = 0.000 for F4         
+
+
+ Least-squares cycle  27   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  27 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   27
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =     0.000 for   x  Cl2      
+
+ Max. shift = 0.000 A for H1        Max. dU = 0.000 for O1         
+
+
+ Least-squares cycle  28   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  28 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   28
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =    -0.001 for   z  F1       
+
+ Max. shift = 0.000 A for F3        Max. dU = 0.000 for C7         
+
+
+ Least-squares cycle  29   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  29 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   29
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =    -0.001 for   z  F1       
+
+ Max. shift = 0.000 A for F1        Max. dU = 0.000 for C7         
+
+
+ Least-squares cycle  30   Maximum vector length =  623   Memory required =     59 /   3283 /   460941
+
+ wR2 =  0.1327 before cycle  30 for    5114 data and    307 /    307 parameters
+
+
+ Summary of restraints applied in cycle   30
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+
+     N      value        esd    shift/esd  parameter
+
+     1     0.58648     0.00118     0.000    OSF
+
+ Mean shift/esd =   0.000  Maximum =     0.000 for   z  F3       
+
+ Max. shift = 0.000 A for H2        Max. dU = 0.000 for O1         
+
+
+ Largest correlation matrix elements
+
+     0.682 y H1 / x H1                      -0.558 U23 F5 / U33 F5                  -0.532 U23 F4 / U33 F4
+    -0.672 U23 F6 / U33 F6                  -0.554 U23 O1 / U33 O1                  -0.525 U23 C14 / U22 C14
+    -0.652 U23 F6 / U22 F6                  -0.551 U23 C11 / U33 C11                -0.522 U23 O1 / U22 O1
+    -0.587 U23 O2 / U33 O2                  -0.550 z H2 / y H2                      -0.520 U23 C13 / U22 C13
+    -0.586 z F6 / y F6                      -0.545 U23 C18 / U33 C18                -0.518 U23 C11 / U22 C11
+    -0.569 U23 O2 / U22 O2                  -0.540 U23 C14 / U33 C14                -0.518 U23 F2 / U33 F2
+    -0.562 U12 F6 / U13 F6                  -0.540 U23 F5 / U22 F5                  -0.518 U23 C18 / U22 C18
+    -0.558 z H1 / x H1                      -0.539 U23 C13 / U33 C13                -0.515 U23 N2 / U33 N2
+
+
+
+ Idealized hydrogen atom generation before cycle  31
+
+ Name     x       y       z    AFIX  d(X-H)  shift  Bonded to  Conformation determined by
+ H4   -0.0670  0.0484  0.7813   43   0.930   0.000   C2            C3  C1  
+ H5    0.5571  0.2620  0.6655   43   0.930   0.000   C5            C6  C4  
+ H6    0.7167  0.3999  0.7055   43   0.930   0.000   C6            C5  C7  
+ H7    0.5642  0.4644  0.8240   43   0.930   0.000   C7            C8  C6  
+ H8    0.3560  0.1601  0.6125   13   0.980   0.000   C12           O1  C3  C13  
+ H9    0.5358  0.0353  0.7311   13   0.980   0.000   C13           N2  C17  C12  
+ H10   0.7810 -0.1021  0.6833   23   0.970   0.000   C14           N2  C15  
+ H11   0.7164 -0.1687  0.6198   23   0.970   0.000   C14           N2  C15  
+ H12   0.6838 -0.3039  0.7836   23   0.970   0.000   C15           C14  C16  
+ H13   0.4795 -0.2925  0.7455   23   0.970   0.000   C15           C14  C16  
+ H14   0.4245 -0.2761  0.8945   23   0.970   0.000   C16           C17  C15  
+ H15   0.5918 -0.1708  0.8602   23   0.970   0.000   C16           C17  C15  
+ H16   0.2253 -0.1495  0.7886   23   0.970   0.000   C17           C13  C16  
+ H17   0.2831 -0.0835  0.8538   23   0.970   0.000   C17           C13  C16  
+
+
+
+  task                                                                       
+
+ ATOM           x        y        z         sof        U11      U22      U33      U23      U13      U12       Ueq
+
+ F1         -0.22880 -0.00171  1.00487    1.00000    0.03237  0.04005  0.02863 -0.00059 -0.00292  0.00426   0.03773
+   0.00212   0.00019  0.00012  0.00009    0.00000    0.00067  0.00075  0.00068  0.00058  0.00053  0.00056   0.00032
+
+ F2         -0.38286  0.05158  0.88298    1.00000    0.02991  0.05732  0.03197 -0.01942 -0.00339 -0.00630   0.03922
+   0.00193   0.00018  0.00014  0.00009    0.00000    0.00066  0.00089  0.00070  0.00065  0.00053  0.00059   0.00033
+
+ F3         -0.36487  0.17017  0.95861    1.00000    0.03519  0.04346  0.03427 -0.01556  0.00285  0.00933   0.03838
+   0.00214   0.00019  0.00013  0.00009    0.00000    0.00070  0.00079  0.00072  0.00062  0.00055  0.00057   0.00033
+
+ F4          0.16644  0.31407  1.01713    1.00000    0.06337  0.04298  0.02683 -0.01604 -0.01308  0.00745   0.04299
+   0.00212   0.00023  0.00013  0.00009    0.00000    0.00091  0.00081  0.00069  0.00062  0.00063  0.00067   0.00035
+
+ F5          0.04012  0.46009  0.91079    1.00000    0.06559  0.04031  0.03586 -0.02082 -0.00897  0.02239   0.04534
+   0.00234   0.00023  0.00013  0.00010    0.00000    0.00095  0.00080  0.00076  0.00065  0.00067  0.00070   0.00037
+
+ F6          0.32858  0.48696  0.94376    1.00000    0.07693  0.05245  0.06385 -0.04353 -0.00206 -0.01284   0.05894
+   0.00227   0.00027  0.00015  0.00013    0.00000    0.00112  0.00097  0.00107  0.00088  0.00085  0.00082   0.00046
+
+ O1          0.14008  0.03503  0.64074    1.00000    0.03275  0.03474  0.02981 -0.01742 -0.01376  0.00807   0.02999
+   0.00216   0.00022  0.00014  0.00011    0.00000    0.00079  0.00085  0.00080  0.00068  0.00063  0.00063   0.00034
+
+ H1          0.05799  0.08435  0.61462    1.00000    0.04499
+   0.04066   0.00326  0.00204  0.00185    0.00000    0.00000
+
+ N1          0.02003  0.23331  0.88257    1.00000    0.02950  0.02469  0.02295 -0.00881 -0.00696  0.00724   0.02554
+   0.00259   0.00025  0.00016  0.00012    0.00000    0.00089  0.00088  0.00085  0.00072  0.00069  0.00069   0.00037
+
+ N2          0.51418 -0.04939  0.63899    1.00000    0.03039  0.02378  0.02267 -0.01183 -0.00586  0.00216   0.02456
+   0.00257   0.00026  0.00016  0.00012    0.00000    0.00090  0.00087  0.00086  0.00071  0.00070  0.00069   0.00036
+
+ H2          0.41972 -0.08339  0.62177    1.00000    0.02948
+   0.01585   0.00261  0.00202  0.00165    0.00000    0.00000
+
+ H3          0.56485  0.01180  0.58582    1.00000    0.02948
+   0.03466   0.00326  0.00156  0.00110    0.00000    0.00000
+
+ C1         -0.06990  0.15109  0.86237    1.00000    0.02740  0.02589  0.02041 -0.00724 -0.00628  0.00690   0.02483
+   0.00305   0.00029  0.00019  0.00014    0.00000    0.00101  0.00103  0.00096  0.00083  0.00079  0.00080   0.00042
+
+ C2          0.00708  0.10587  0.79255    1.00000    0.02810  0.02461  0.02440 -0.00973 -0.00772  0.00313   0.02524
+   0.00305   0.00030  0.00019  0.00014    0.00000    0.00100  0.00101  0.00101  0.00084  0.00080  0.00079   0.00042
+
+ H4         -0.06703  0.04839  0.78133    1.00000    0.03029
+                                          0.00000    0.00000
+
+ C3          0.19301  0.14754  0.74109    1.00000    0.02923  0.02022  0.01995 -0.00677 -0.00590  0.00443   0.02322
+   0.00296   0.00029  0.00018  0.00014    0.00000    0.00100  0.00095  0.00093  0.00078  0.00078  0.00077   0.00041
+
+ C4          0.29932  0.23706  0.76020    1.00000    0.02904  0.01871  0.02158 -0.00595 -0.00667  0.00519   0.02338
+   0.00299   0.00029  0.00018  0.00014    0.00000    0.00099  0.00093  0.00096  0.00079  0.00078  0.00076   0.00041
+
+ C5          0.49406  0.28641  0.71306    1.00000    0.03246  0.02319  0.02569 -0.00740 -0.00222  0.00244   0.02798
+   0.00323   0.00031  0.00019  0.00015    0.00000    0.00108  0.00101  0.00104  0.00085  0.00084  0.00083   0.00044
+
+ H5          0.55714  0.26196  0.66551    1.00000    0.03358
+                                          0.00000    0.00000
+
+ C6          0.58908  0.36898  0.73678    1.00000    0.03442  0.02316  0.03562 -0.00615 -0.00228 -0.00307   0.03298
+   0.00345   0.00034  0.00020  0.00017    0.00000    0.00114  0.00105  0.00121  0.00093  0.00093  0.00086   0.00049
+
+ H6          0.71671  0.39986  0.70548    1.00000    0.03958
+                                          0.00000    0.00000
+
+ C7          0.49667  0.40850  0.80828    1.00000    0.04330  0.02091  0.03816 -0.00935 -0.01237 -0.00124   0.03410
+   0.00339   0.00035  0.00020  0.00017    0.00000    0.00127  0.00104  0.00126  0.00094  0.00100  0.00090   0.00050
+
+ H7          0.56422  0.46441  0.82404    1.00000    0.04092
+                                          0.00000    0.00000
+
+ C8          0.30842  0.36492  0.85441    1.00000    0.04163  0.02075  0.02689 -0.00938 -0.00836  0.00419   0.02939
+   0.00322   0.00033  0.00019  0.00015    0.00000    0.00121  0.00100  0.00107  0.00086  0.00091  0.00086   0.00046
+
+ C9          0.20437  0.27756  0.83188    1.00000    0.03098  0.02033  0.02201 -0.00723 -0.00734  0.00516   0.02440
+   0.00300   0.00030  0.00018  0.00014    0.00000    0.00104  0.00096  0.00097  0.00080  0.00080  0.00079   0.00041
+
+ C10        -0.26307  0.09419  0.92713    1.00000    0.03008  0.03123  0.02391 -0.01025 -0.00677  0.00662   0.02827
+   0.00320   0.00031  0.00020  0.00015    0.00000    0.00106  0.00113  0.00103  0.00090  0.00083  0.00086   0.00045
+
+ C11         0.20982  0.40608  0.93101    1.00000    0.05322  0.02773  0.03327 -0.01618 -0.00922  0.00287   0.03648
+   0.00350   0.00038  0.00021  0.00017    0.00000    0.00143  0.00114  0.00123  0.00100  0.00105  0.00101   0.00053
+
+ C12         0.28365  0.09459  0.66928    1.00000    0.02745  0.02513  0.01942 -0.00924 -0.00550  0.00312   0.02361
+   0.00292   0.00029  0.00018  0.00014    0.00000    0.00098  0.00100  0.00093  0.00080  0.00076  0.00078   0.00041
+
+ H8          0.35598  0.16015  0.61246    1.00000    0.02834
+                                          0.00000    0.00000
+
+ C13         0.42791 -0.00338  0.71442    1.00000    0.02830  0.02408  0.02065 -0.01177 -0.00503  0.00311   0.02327
+   0.00298   0.00029  0.00018  0.00014    0.00000    0.00099  0.00100  0.00094  0.00081  0.00077  0.00078   0.00041
+
+ H9          0.53579  0.03530  0.73111    1.00000    0.02793
+                                          0.00000    0.00000
+
+ C14         0.66893 -0.14053  0.67051    1.00000    0.03048  0.03132  0.03735 -0.01758 -0.00616  0.00715   0.03166
+   0.00342   0.00032  0.00020  0.00017    0.00000    0.00109  0.00116  0.00124  0.00099  0.00092  0.00088   0.00048
+
+ H10         0.78095 -0.10215  0.68334    1.00000    0.03799
+                                          0.00000    0.00000
+
+ H11         0.71644 -0.16872  0.61976    1.00000    0.03799
+                                          0.00000    0.00000
+
+ C15         0.58054 -0.24844  0.76065    1.00000    0.03588  0.02570  0.03846 -0.01219 -0.00966  0.00598   0.03300
+   0.00345   0.00034  0.00020  0.00017    0.00000    0.00117  0.00109  0.00126  0.00097  0.00097  0.00089   0.00049
+
+ H12         0.68379 -0.30386  0.78359    1.00000    0.03960
+                                          0.00000    0.00000
+
+ H13         0.47953 -0.29253  0.74549    1.00000    0.03960
+                                          0.00000    0.00000
+
+ C16         0.48818 -0.20626  0.83960    1.00000    0.04248  0.02586  0.02888 -0.00627 -0.01023  0.00520   0.03322
+   0.00353   0.00035  0.00020  0.00016    0.00000    0.00123  0.00109  0.00113  0.00092  0.00095  0.00092   0.00049
+
+ H14         0.42455 -0.27613  0.89451    1.00000    0.03987
+                                          0.00000    0.00000
+
+ H15         0.59182 -0.17084  0.86023    1.00000    0.03987
+                                          0.00000    0.00000
+
+ C17         0.33513 -0.11180  0.80363    1.00000    0.03608  0.02735  0.02249 -0.00780 -0.00537  0.00555   0.02912
+   0.00340   0.00032  0.00019  0.00015    0.00000    0.00113  0.00108  0.00100  0.00087  0.00085  0.00088   0.00045
+
+ H16         0.22528 -0.14946  0.78865    1.00000    0.03495
+                                          0.00000    0.00000
+
+ H17         0.28310 -0.08348  0.85377    1.00000    0.03495
+                                          0.00000    0.00000
+
+ Cl1         0.91440  0.34266  0.30596    1.00000    0.04392  0.06937  0.02410 -0.01139 -0.00197  0.00444   0.04819
+   0.00106   0.00009  0.00007  0.00004    0.00000    0.00035  0.00046  0.00029  0.00028  0.00024  0.00030   0.00019
+
+ Cl2         1.10600  0.35854  0.45615    1.00000    0.05723  0.05188  0.05097 -0.00329 -0.02045 -0.02449   0.05705
+   0.00096   0.00011  0.00007  0.00005    0.00000    0.00041  0.00041  0.00041  0.00032  0.00032  0.00032   0.00022
+
+ Cl3         0.70646  0.44205  0.43618    1.00000    0.08195  0.02976  0.05812 -0.01453 -0.00816  0.01966   0.05769
+   0.00126   0.00012  0.00006  0.00005    0.00000    0.00052  0.00033  0.00044  0.00031  0.00037  0.00032   0.00022
+
+ O2          0.64706  0.16018  0.46652    1.00000    0.04141  0.04233  0.03453 -0.02387 -0.00394 -0.00460   0.03689
+   0.00228   0.00024  0.00015  0.00012    0.00000    0.00089  0.00095  0.00087  0.00077  0.00069  0.00072   0.00038
+
+ O3          0.82360  0.16198  0.57790    1.00000    0.03351  0.03587  0.02964 -0.00444 -0.00830  0.00208   0.03514
+   0.00241   0.00023  0.00015  0.00011    0.00000    0.00081  0.00087  0.00085  0.00069  0.00065  0.00066   0.00037
+
+ C18         0.77493  0.20402  0.49632    1.00000    0.02598  0.02505  0.02935 -0.01451 -0.00183  0.00456   0.02585
+   0.00307   0.00029  0.00019  0.00015    0.00000    0.00099  0.00102  0.00109  0.00089  0.00083  0.00079   0.00043
+
+ C19         0.87589  0.33095  0.42622    1.00000    0.03791  0.03022  0.02647 -0.00879 -0.00790  0.00277   0.03188
+   0.00336   0.00034  0.00021  0.00016    0.00000    0.00117  0.00115  0.00108  0.00092  0.00090  0.00091   0.00047
+
+
+
+ Final Structure Factor Calculation for  task                                                                       
+
+ Total number of l.s. parameters =   307  Maximum vector length =  623   Memory required =     59 /   2976 /    30527
+
+ wR2 =  0.1327 before cycle  31 for    5114 data and      0 /    307 parameters
+
+
+ Summary of restraints applied in cycle   31
+
+               ANTIBUMP  DFIX    DANG SAME/SADI CHIV/Z CHIV/NZ   FLAT    DELU    RIGU    SIMU    ISOR    SUMP
+
+       Number       0       3       0       0       0       0       0       0       0       0       0       0
+
+ rms sigma      0.0000  0.0100  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+ rms deviation  0.0000  0.0030  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+
+
+ GooF = S =     1.018;     Restrained GooF =      1.018 for       3 restraints
+
+ Weight = 1 / [ sigma^2(Fo^2) + ( 0.0695 * P )^2 +   0.59 * P ]   where  P = ( Max ( Fo^2, 0 ) + 2 * Fc^2 ) / 3
+
+ wR2 = 0.1327, GooF = S = 1.018, Restrained GooF = 1.018 for all data
+ R1 = 0.0469 for 3880 Fo > 4sig(Fo) and 0.0672 for all 5114 data
+
+ Occupancy sum of asymmetric unit =    33.00 for non-hydrogen and    17.00 for H and D atoms
+
+
+
+ Principal mean square atomic displacements U
+
+   0.0575   0.0318   0.0239   F1  
+   0.0606   0.0301   0.0269   F2  
+   0.0526   0.0395   0.0230   F3  
+   0.0641   0.0420   0.0229   F4  
+   0.0760   0.0371   0.0229   F5  
+   0.0937   0.0630   0.0202   F6  
+   0.0422   0.0282   0.0196   O1  
+   0.0330   0.0238   0.0198   N1  
+   0.0306   0.0249   0.0182   N2  
+   0.0324   0.0239   0.0182   C1  
+   0.0299   0.0244   0.0215   C2  
+   0.0300   0.0217   0.0180   C3  
+   0.0301   0.0236   0.0164   C4  
+   0.0345   0.0269   0.0226   C5  
+   0.0412   0.0364   0.0213   C6  
+   0.0489   0.0332   0.0202   C7  
+   0.0419   0.0261   0.0202   C8  
+   0.0320   0.0229   0.0182   C9  
+   0.0356   0.0268   0.0224   C10  
+   0.0533   0.0338   0.0223   C11  
+   0.0282   0.0244   0.0183   C12  
+   0.0288   0.0242   0.0168   C13  
+   0.0388   0.0328   0.0234   C14  
+   0.0408   0.0343   0.0239   C15  
+   0.0433   0.0342   0.0222   C16  
+   0.0378   0.0277   0.0219   C17  
+   0.0760   0.0447   0.0238   Cl1  
+   0.1026   0.0419   0.0267   Cl2  
+   0.0900   0.0595   0.0236   Cl3  
+   0.0514   0.0377   0.0216   O2  
+   0.0469   0.0338   0.0247   O3  
+   0.0312   0.0285   0.0179   C18  
+   0.0383   0.0325   0.0249   C19  
+
+     0  atoms may be split and     0  atoms NPD
+
+
+
+ Analysis of variance for reflections employed in refinement      K = Mean[Fo^2] / Mean[Fc^2]  for group
+
+
+ Fc/Fc(max)       0.000    0.011    0.021    0.032    0.044    0.059    0.075    0.096    0.127    0.198    1.000
+
+ Number in group       549.     508.     481.     523.     507.     519.     499.     502.     514.     512.
+
+            GooF      0.912    0.993    1.044    1.092    1.166    1.035    1.097    0.922    0.959    0.940
+
+             K        2.221    1.031    0.962    0.964    0.987    0.987    1.008    1.012    1.019    1.010
+
+
+ Resolution(A)    0.77     0.80     0.83     0.87     0.92     0.97     1.05     1.15     1.32     1.65     inf
+
+ Number in group       525.     505.     510.     517.     509.     503.     515.     517.     500.     513.
+
+            GooF      0.980    0.954    0.950    1.029    1.061    1.013    0.949    0.852    1.022    1.311
+
+             K        1.039    1.043    1.031    1.021    1.015    1.009    1.018    1.030    1.027    0.995
+
+             R1       0.190    0.157    0.129    0.101    0.083    0.065    0.048    0.036    0.037    0.036
+
+
+ Recommended weighting scheme:  WGHT    0.0613    0.6132
+
+
+ Most Disagreeable Reflections (* if suppressed or used for Rfree).
+ Error/esd is calculated as sqrt(wD^2/<wD^2>) where w is given by the weight
+ formula, D = Fo^2-Fc^2 and <> refers to the average over all reflections.
+
+     h   k   l          Fo^2          Fc^2    Error/esd  Fc/Fc(max)  Resolution(A)
+
+     1   7   3         20.87          2.54       5.86       0.013       1.64
+     2   3   1         22.54          8.73       4.49       0.024       2.53
+     7  -2  11         20.06         76.17       4.03       0.071       0.80
+     5   6   9          5.81         19.93       3.81       0.036       1.06
+     7   6   6         16.38         40.45       3.66       0.052       0.87
+     2  -1   6         14.87          4.17       3.66       0.017       1.92
+    -7   3   0         11.39         29.70       3.63       0.045       0.94
+     2  -1   4         43.57         25.16       3.61       0.041       2.43
+     3  10   0         12.73         30.85       3.55       0.045       0.96
+     3   2   1          6.37          1.10       3.52       0.009       2.10
+     2   3   6         13.90          4.18       3.46       0.017       2.10
+    -7   1   8        192.83        121.44       3.40       0.090       0.80
+     5   7  11         23.04         43.29       3.40       0.054       0.97
+     2   6  19         -0.73         31.40       3.40       0.046       0.80
+     2   5   6         10.89          3.16       3.39       0.015       1.81
+     2   1   1       1867.54       2400.16       3.34       0.400       3.27
+     4   0   0         72.88        107.36       3.33       0.085       1.68
+     1   6   3          3.32         13.34       3.28       0.030       1.90
+     2   2   3        308.16        407.83       3.25       0.165       2.84
+     0  -2   6        290.33        221.71       3.17       0.122       1.89
+     0   2   8          6.17          0.32       3.17       0.005       1.88
+     5   6   8         27.06         47.67       3.14       0.056       1.08
+     6   6  15         87.61        132.62       3.12       0.094       0.80
+     4   2   8         18.76         33.55       3.07       0.047       1.36
+     3   0  14         -4.96         17.47       3.05       0.034       0.97
+     2   1   2       1415.88       1791.70       3.05       0.346       3.21
+     2   2   2       1001.38       1271.91       3.04       0.291       2.95
+    -2   7  11          8.00         19.11       3.03       0.036       1.13
+    -3   8  12          9.86         24.45       3.03       0.040       0.97
+    -2   6  18        248.80        182.78       3.03       0.110       0.79
+    -8  -1   4        430.55        323.62       3.03       0.147       0.78
+     5   7  10          1.17         10.01       2.98       0.026       0.99
+    -1 -11   6         -6.30         16.24       2.93       0.033       0.79
+    -2   2   4         46.45         30.60       2.93       0.045       2.33
+     7   5   5         41.86         66.68       2.92       0.067       0.90
+     7  -1   6         67.44         45.37       2.92       0.055       0.93
+     0   5   9        429.49        340.76       2.91       0.151       1.58
+     2  -1   2       2213.02       2750.81       2.91       0.429       3.00
+    -2   0   5          3.41         10.38       2.91       0.026       2.00
+     2   3   8       1139.94        921.75       2.88       0.248       1.75
+     1   4   5        255.09        329.69       2.87       0.148       2.40
+    -3   7   3         56.10         35.30       2.87       0.049       1.35
+    -3   4  17        455.32        348.61       2.85       0.153       0.78
+     2  -2   5         93.80        128.36       2.82       0.093       1.95
+     1  12  17         -0.39         19.88       2.81       0.036       0.78
+     3  -4   3         63.92         90.48       2.81       0.078       1.60
+    -1   0   4          2.92          0.01       2.81       0.001       2.91
+     1   1   5        428.62        539.13       2.79       0.190       2.90
+    -2   4   0        113.01         84.50       2.77       0.075       2.18
+    -4  -2  10         23.19         39.59       2.76       0.051       0.93
+
+
+
+ Bond lengths and angles
+
+ F1 -            Distance        Angles
+ C10       1.3414 (0.0025) 
+                 F1             
+
+ F2 -            Distance        Angles
+ C10       1.3404 (0.0025) 
+                 F2             
+
+ F3 -            Distance        Angles
+ C10       1.3244 (0.0024) 
+                 F3             
+
+ F4 -            Distance        Angles
+ C11       1.3397 (0.0028) 
+                 F4             
+
+ F5 -            Distance        Angles
+ C11       1.3371 (0.0029) 
+                 F5             
+
+ F6 -            Distance        Angles
+ C11       1.3434 (0.0028) 
+                 F6             
+
+ O1 -            Distance        Angles
+ C12       1.4166 (0.0024) 
+                 O1             
+
+ N1 -            Distance        Angles
+ C1        1.3072 (0.0027) 
+ C9        1.3639 (0.0027)  116.92 (0.17)
+                 N1              C1           
+
+ N2 -            Distance        Angles
+ C13       1.5000 (0.0024) 
+ C14       1.5003 (0.0027)  113.36 (0.16)
+                 N2              C13          
+
+ C1 -            Distance        Angles
+ N1        1.3072 (0.0027) 
+ C2        1.4038 (0.0028)  125.35 (0.19)
+ C10       1.5096 (0.0029)  115.37 (0.18) 119.03 (0.18)
+                 C1              N1            C2           
+
+ C2 -            Distance        Angles
+ C3        1.3716 (0.0029) 
+ C1        1.4038 (0.0028)  119.15 (0.19)
+                 C2              C3           
+
+ C3 -            Distance        Angles
+ C2        1.3716 (0.0029) 
+ C4        1.4278 (0.0028)  118.16 (0.18)
+ C12       1.5179 (0.0027)  119.96 (0.18) 121.83 (0.17)
+                 C3              C2            C4           
+
+ C4 -            Distance        Angles
+ C5        1.4225 (0.0030) 
+ C3        1.4278 (0.0028)  123.81 (0.18)
+ C9        1.4283 (0.0028)  118.56 (0.18) 117.62 (0.18)
+                 C4              C5            C3           
+
+ C5 -            Distance        Angles
+ C6        1.3607 (0.0031) 
+ C4        1.4225 (0.0029)  120.73 (0.20)
+                 C5              C6           
+
+ C6 -            Distance        Angles
+ C5        1.3607 (0.0031) 
+ C7        1.4128 (0.0033)  120.96 (0.21)
+                 C6              C5           
+
+ C7 -            Distance        Angles
+ C8        1.3671 (0.0033) 
+ C6        1.4128 (0.0033)  120.31 (0.20)
+                 C7              C8           
+
+ C8 -            Distance        Angles
+ C7        1.3671 (0.0033) 
+ C9        1.4285 (0.0029)  120.36 (0.20)
+ C11       1.5040 (0.0030)  120.53 (0.20) 119.10 (0.20)
+                 C8              C7            C9           
+
+ C9 -            Distance        Angles
+ N1        1.3639 (0.0027) 
+ C4        1.4283 (0.0028)  122.79 (0.18)
+ C8        1.4285 (0.0029)  118.09 (0.18) 119.08 (0.19)
+                 C9              N1            C4           
+
+ C10 -           Distance        Angles
+ F3        1.3244 (0.0024) 
+ F2        1.3404 (0.0025)  107.34 (0.17)
+ F1        1.3414 (0.0025)  106.89 (0.17) 106.53 (0.17)
+ C1        1.5096 (0.0029)  113.65 (0.18) 111.64 (0.17) 110.42 (0.16)
+                 C10             F3            F2            F1           
+
+ C11 -           Distance        Angles
+ F5        1.3371 (0.0029) 
+ F4        1.3397 (0.0028)  106.71 (0.20)
+ F6        1.3434 (0.0027)  106.71 (0.19) 105.66 (0.19)
+ C8        1.5040 (0.0030)  113.07 (0.19) 112.85 (0.19) 111.35 (0.20)
+                 C11             F5            F4            F6           
+
+ C12 -           Distance        Angles
+ O1        1.4166 (0.0024) 
+ C3        1.5179 (0.0027)  112.85 (0.16)
+ C13       1.5378 (0.0028)  105.73 (0.16) 110.15 (0.16)
+                 C12             O1            C3           
+
+ C13 -           Distance        Angles
+ N2        1.5000 (0.0024) 
+ C17       1.5227 (0.0029)  108.73 (0.16)
+ C12       1.5378 (0.0028)  107.07 (0.16) 115.13 (0.17)
+                 C13             N2            C17          
+
+ C14 -           Distance        Angles
+ N2        1.5003 (0.0027) 
+ C15       1.5189 (0.0032)  109.77 (0.17)
+                 C14             N2           
+
+ C15 -           Distance        Angles
+ C14       1.5189 (0.0032) 
+ C16       1.5284 (0.0032)  111.19 (0.18)
+                 C15             C14          
+
+ C16 -           Distance        Angles
+ C17       1.5262 (0.0030) 
+ C15       1.5284 (0.0032)  110.85 (0.18)
+                 C16             C17          
+
+ C17 -           Distance        Angles
+ C13       1.5227 (0.0029) 
+ C16       1.5262 (0.0030)  110.86 (0.18)
+                 C17             C13          
+
+ Cl1 -           Distance        Angles
+ C19       1.7663 (0.0023) 
+                 Cl1            
+
+ Cl2 -           Distance        Angles
+ C19       1.7594 (0.0023) 
+                 Cl2            
+
+ Cl3 -           Distance        Angles
+ C19       1.7839 (0.0024) 
+                 Cl3            
+
+ O2 -            Distance        Angles
+ C18       1.2383 (0.0025) 
+                 O2             
+
+ O3 -            Distance        Angles
+ C18       1.2452 (0.0026) 
+                 O3             
+
+ C18 -           Distance        Angles
+ O2        1.2383 (0.0025) 
+ O3        1.2452 (0.0026)  127.30 (0.20)
+ C19       1.5624 (0.0030)  116.36 (0.19) 116.18 (0.18)
+                 C18             O2            O3           
+
+ C19 -           Distance        Angles
+ C18       1.5624 (0.0030) 
+ Cl2       1.7594 (0.0023)  111.80 (0.15)
+ Cl1       1.7663 (0.0023)  111.57 (0.15) 108.49 (0.12)
+ Cl3       1.7839 (0.0024)  105.96 (0.14) 110.40 (0.13) 108.56 (0.12)
+                 C19             C18           Cl2           Cl1          
+
+
+ FMAP and GRID set by program
+
+ FMAP   2   1  36
+ GRID    -3.030  -2  -1     3.030   2   1
+
+ R1 =  0.0668 for   5114 unique reflections after merging for Fourier
+
+
+ Electron density synthesis with coefficients Fo-Fc
+
+ Highest peak    0.81  at  0.8244  0.4556  0.4510  [  0.90 A from CL3 ]
+ Deepest hole   -0.59  at  0.6110  0.4415  0.4247  [  0.70 A from CL3 ]
+
+
+ Fourier peaks appended to .res file
+
+              x       y       z       sof     U      Peak   Distances to nearest atoms (including eq.)
+
+ Q1    1   0.8244  0.4556  0.4510   1.00000  0.05    0.81   0.90 CL3  1.68 C19  2.23 CL2  2.80 C18
+ Q2    1   0.9983  0.4076  0.3010   1.00000  0.05    0.41   0.93 CL1  1.84 C19  2.43 CL2  2.80 CL3
+ Q3    1   0.2444  0.1889  0.7521   1.00000  0.05    0.26   0.69 C3  0.74 C4  1.79 C2  1.88 C9
+ Q4    1   0.3433  0.0387  0.6979   1.00000  0.05    0.26   0.77 C13  0.79 C12  1.47 H9  1.52 H8
+ Q5    1   0.3881  0.2525  0.7359   1.00000  0.05    0.25   0.65 C4  0.79 C5  1.43 H5  1.80 C3
+ Q6    1   0.6015  0.2070  0.4278   1.00000  0.05    0.24   0.74 O2  1.68 C18  1.90 H2  2.37 C19
+ Q7    1   0.8406  0.1436  0.5348   1.00000  0.05    0.24   0.76 O3  0.90 C18  1.76 O2  2.01 H1
+ Q8    1   1.2016  0.3257  0.4631   1.00000  0.05    0.24   0.76 CL2  2.36 C19  2.64 H11  2.72 H8
+ Q9    1   1.0653  0.3729  0.4982   1.00000  0.05    0.24   0.74 CL2  1.99 C19  2.75 O3  2.76 CL3
+ Q10   1   0.3599 -0.0635  0.7488   1.00000  0.05    0.24   0.80 C13  0.81 C17  1.27 H16^a  1.54 H17
+ Q11   1   0.1350  0.1227  0.7696   1.00000  0.05    0.23   0.53 C3  0.88 C2  1.59 H4  1.71 C4
+ Q12   1   0.5628  0.0182  0.7190   1.00000  0.05    0.22   0.36 H9  0.97 C13  1.76 N2  2.06 H3
+ Q13   1   0.3853  0.3732  0.8354   1.00000  0.05    0.21   0.55 C8  0.84 C7  1.58 H7  1.70 C9
+ Q14   1  -0.1530  0.1249  0.8910   1.00000  0.05    0.21   0.66 C1  0.85 C10  1.70 N1  1.81 C2
+ Q15   1   0.5440  0.2873  0.3893   1.00000  0.05    0.21   1.74 O2  2.06 H13  2.32 H11  2.37 C18
+ Q16   1   0.6050 -0.0905  0.6611   1.00000  0.05    0.21   0.72 C14  0.82 N2  1.28 H10  1.37 H3
+ Q17   1  -0.0653  0.0111  0.9958   1.00000  0.05    0.21   1.11 F1  1.87 C10  2.00 F1  2.08 C1
+ Q18   1   0.2756  0.3186  0.8522   1.00000  0.05    0.20   0.61 C8  0.85 C9  1.74 C7  1.88 C11
+ Q19   1   0.5391  0.3188  0.7390   1.00000  0.05    0.20   0.67 C6  0.74 C5  1.45 H6  1.51 H5
+ Q20   1   0.7776  0.2774  0.2909   1.00000  0.05    0.20   1.31 CL1  1.90 H13  2.28 H16^a  2.45 H2
+
+ Shortest distances between peaks (including symmetry equivalents)
+
+     13  18  0.93     17  17  0.94      3  11  1.01      6  15  1.02      3   5  1.17      4  10  1.18      8   9  1.24
+      5  19  1.31      4  12  1.57     10  12  1.59     12  16  1.82     14  17  1.83     13  19  1.99      1   9  1.99
+     15  20  2.06     10  16  2.09      6  20  2.11      4  11  2.14      5  11  2.18      2  20  2.22      5  18  2.24
+      3   4  2.29     18  19  2.30      6   7  2.39      5  13  2.45      3  19  2.47      4  16  2.49     11  14  2.50
+     14  17  2.53      8  15  2.56      3  18  2.58      1   9  2.59      1   2  2.68     10  11  2.77      6  16  2.78
+      4   5  2.84      2   8  2.85      7   9  2.94     15  16  2.95      2   9  2.98      1   8  2.98      7  12  2.99
+
+
+ Time profile in seconds
+ -----------------------
+
+      0.01: Read and process instructions
+      0.00: Fit rigid groups
+      0.00: Interpret restraints etc.
+      0.00: Generate connectivity array
+      0.00: Analyse DFIX and DANG restraints
+      0.00: Analyse SAME, SADI and NCSY restraints
+      0.00: Generate CHIV restraints
+      0.00: Check if bonds in residues restrained
+      0.00: Generate DELU and RIGU restraints
+      0.00: Generate SIMU restraints
+      0.00: Generate ISOR restraints
+      0.00: Analyse electron density
+      0.00: Analyse other restraints etc.
+      0.66: Read intensity data, sort/merge etc.
+      0.00: Set up constraints
+      0.00: OSF, H-atoms from difference map
+      0.34: Set up l.s. refinement
+      0.01: Generate idealized H-atoms
+      1.18: Structure factors and derivatives
+      3.60: Sum l.s. matrices
+      0.00: Generate and apply antibumping restraints
+      0.08: Apply other restraints
+      2.27: Solve l.s. equations
+      0.00: Generate HTAB table
+      2.58: Other dependent quantities, CIF, tables
+      0.11: Analysis of variance
+      0.48: Merge reflections for Fourier and .fcf
+      0.01: Fourier summations
+      0.09: Peaksearch
+      0.00: Analyse peaklist
+
+ ** WARNING: These times are only approximate for multiple threads.
+             To get better estimates run with -t1 **
+
+   Please cite: G.M. Sheldrick (2015) "Crystal structure refinement with
+   SHELXL", Acta Cryst., C71, 3-8 (Open Access) if SHELXL proves useful.
+
+ +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ +  s             finished at 09:11:02   Total elapsed time:     11.44 secs  +
+ +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++

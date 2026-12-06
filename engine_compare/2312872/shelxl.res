@@ -1,7 +1,7 @@
 
 TITL mo_EG77A_0m_a.res in C2/c
     s.res
-    created by SHELXL-2025/1 at 20:51:37 on 01-Dec-2026
+    created by SHELXL-2025/1 at 09:09:54 on 06-Dec-2026
 REM Old TITL mo_EG77A_0m in Cc
 REM SHELXT solution in C2/c: R1 0.055, Rweak 0.009, Alpha 0.026
 REM <I/s>   2.432 for   55 systematic absences,  Orientation as input
@@ -53,7 +53,7 @@ HKLF 4
 
 
 REM  mo_EG77A_0m_a.res in C2/c
-REM wR2 = 0.0421, GooF = S = 1.150, Restrained GooF = 1.151 for all data
+REM wR2 = 0.0421, GooF = S = 1.150, Restrained GooF = 1.150 for all data
 REM R1 = 0.0139 for 945 Fo > 4sig(Fo) and 0.0141 for all 959 data
 REM 56 parameters refined using 1 restraints
 

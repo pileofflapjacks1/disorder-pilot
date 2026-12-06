@@ -23,7 +23,7 @@ REM 181 parameters refined using 3 restraints
 REM Highest difference peak  0.375,  deepest hole -0.463,  1-sigma level  0.069
 TITL pc38_auto_a.res in C2/m
     s.res
-    created by SHELXL-2025/1 at 20:52:08 on 01-Dec-2026
+    created by SHELXL-2025/1 at 09:11:37 on 06-Dec-2026
 CELL 1.54184 14.5524 18.5525 8.1383 90.000 90.245 90.000
 ZERR 2.0000 0.0003 0.0004 0.0001 0.000 0.002 0.000
 LATT 7
@@ -128,7 +128,7 @@ H19C  2    0.340715    0.483294    0.187115    10.50000   -1.50000
 PART 0
 AFIX   0
 O20   4    0.524020    0.500000    0.471624    10.25000    0.02610
-H20A  2    0.561672    0.500000    0.573872    10.25000   -1.20000
+H20A  2    0.561672    0.500000    0.573873    10.25000   -1.20000
 H20B  2    0.568963    0.500000    0.381696    10.25000   -1.20000
 HKLF 4
 

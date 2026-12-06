@@ -2,7 +2,7 @@
  +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
  +  SHELXL -  CRYSTAL STRUCTURE REFINEMENT  -   MULTI-CPU VERSION  +
  +  Copyright(C) George M. Sheldrick 1993-2025     Version 2025/1  +
- +  s                          started at 20:52:06 on 01-Dec-2026  +
+ +  s                          started at 09:11:35 on 06-Dec-2026  +
  +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
  Command line parameters: s -a50000 -b3000 -c624 -g0 -m0 -t4
@@ -343,7 +343,7 @@
 
      N      value        esd    shift/esd  parameter
 
-     1     0.31568     0.00078    -0.052    OSF
+     1     0.31568     0.00078    -0.051    OSF
 
  Mean shift/esd =   0.017  Maximum =    -0.091 for   z  C18^a    
 
@@ -373,7 +373,7 @@
 
      N      value        esd    shift/esd  parameter
 
-     1     0.31568     0.00078     0.000    OSF
+     1     0.31568     0.00078    -0.001    OSF
 
  Mean shift/esd =   0.002  Maximum =    -0.027 for  U33 C19A^b   
 
@@ -403,7 +403,7 @@
 
      N      value        esd    shift/esd  parameter
 
-     1     0.31568     0.00078     0.000    OSF
+     1     0.31568     0.00078    -0.001    OSF
 
  Mean shift/esd =   0.001  Maximum =    -0.011 for  U33 C19A^b   
 
@@ -555,9 +555,9 @@
 
      1     0.31568     0.00078     0.000    OSF
 
- Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
+ Mean shift/esd =   0.000  Maximum =     0.001 for   y  Cu1      
 
- Max. shift = 0.000 A for H20B        Max. dU = 0.000 for C18^a    
+ Max. shift = 0.000 A for H19A^b       Max. dU = 0.000 for C19A^b  
 
 
  Least-squares cycle  10   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -585,9 +585,9 @@
 
      1     0.31568     0.00078     0.000    OSF
 
- Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
+ Mean shift/esd =   0.000  Maximum =     0.001 for   y  Cu1      
 
- Max. shift = 0.000 A for H19A^b       Max. dU = 0.000 for C19A^b  
+ Max. shift = 0.000 A for H20A        Max. dU = 0.000 for C19A^b   
 
 
  Least-squares cycle  11   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -617,7 +617,7 @@
 
  Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
 
- Max. shift = 0.000 A for C18^a        Max. dU = 0.000 for C19A^b  
+ Max. shift = 0.000 A for H20B        Max. dU = 0.000 for C18^a    
 
 
  Least-squares cycle  12   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -647,7 +647,7 @@
 
  Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
 
- Max. shift = 0.000 A for H20B        Max. dU = 0.000 for C19A^b   
+ Max. shift = 0.000 A for H20A        Max. dU = 0.000 for C19A^b   
 
 
  Least-squares cycle  13   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -677,7 +677,7 @@
 
  Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
 
- Max. shift = 0.000 A for H19A^b       Max. dU = 0.000 for C19A^b  
+ Max. shift = 0.000 A for H20B        Max. dU = 0.000 for C19A^b   
 
 
  Least-squares cycle  14   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -707,7 +707,7 @@
 
  Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
 
- Max. shift = 0.000 A for H20B        Max. dU = 0.000 for C19A^b   
+ Max. shift = 0.000 A for H20B        Max. dU = 0.000 for C12      
 
 
  Least-squares cycle  15   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -737,7 +737,7 @@
 
  Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
 
- Max. shift = 0.000 A for H11B        Max. dU = 0.000 for C19A^b   
+ Max. shift = 0.000 A for C5        Max. dU = 0.000 for C12        
 
 
  Least-squares cycle  16   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -767,7 +767,7 @@
 
  Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
 
- Max. shift = 0.000 A for C6        Max. dU = 0.000 for C19A^b     
+ Max. shift = 0.000 A for H20B        Max. dU = 0.000 for C19A^b   
 
 
  Least-squares cycle  17   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -797,7 +797,7 @@
 
  Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
 
- Max. shift = 0.000 A for H20B        Max. dU = 0.000 for C19A^b   
+ Max. shift = 0.000 A for C4        Max. dU = 0.000 for C9         
 
 
  Least-squares cycle  18   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -857,7 +857,7 @@
 
  Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
 
- Max. shift = 0.000 A for H20B        Max. dU = 0.000 for C19A^b   
+ Max. shift = 0.000 A for C4        Max. dU = 0.000 for C19A^b     
 
 
  Least-squares cycle  20   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -887,7 +887,7 @@
 
  Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
 
- Max. shift = 0.000 A for C6        Max. dU = 0.000 for C19A^b     
+ Max. shift = 0.000 A for H20B        Max. dU = 0.000 for C19A^b   
 
 
  Least-squares cycle  21   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -917,7 +917,7 @@
 
  Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
 
- Max. shift = 0.000 A for H20B        Max. dU = 0.000 for C19A^b   
+ Max. shift = 0.000 A for C4        Max. dU = 0.000 for N1         
 
 
  Least-squares cycle  22   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -947,7 +947,7 @@
 
  Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
 
- Max. shift = 0.000 A for H20A        Max. dU = 0.000 for C18^a    
+ Max. shift = 0.000 A for H19A^b       Max. dU = 0.000 for C19A^b  
 
 
  Least-squares cycle  23   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -977,7 +977,7 @@
 
  Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
 
- Max. shift = 0.000 A for H20A        Max. dU = 0.000 for C12      
+ Max. shift = 0.000 A for C4        Max. dU = 0.000 for N1         
 
 
  Least-squares cycle  24   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -1007,7 +1007,7 @@
 
  Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
 
- Max. shift = 0.000 A for H19A^b       Max. dU = 0.000 for C18^a   
+ Max. shift = 0.000 A for H20B        Max. dU = 0.000 for C12      
 
 
  Least-squares cycle  25   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -1037,7 +1037,7 @@
 
  Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
 
- Max. shift = 0.000 A for H20A        Max. dU = 0.000 for C9       
+ Max. shift = 0.000 A for C4        Max. dU = 0.000 for C19A^b     
 
 
  Least-squares cycle  26   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -1067,7 +1067,7 @@
 
  Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
 
- Max. shift = 0.000 A for C5        Max. dU = 0.000 for C19A^b     
+ Max. shift = 0.000 A for C18^a        Max. dU = 0.000 for C19A^b  
 
 
  Least-squares cycle  27   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -1097,7 +1097,7 @@
 
  Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
 
- Max. shift = 0.000 A for C6        Max. dU = 0.000 for C9         
+ Max. shift = 0.000 A for H20A        Max. dU = 0.000 for C19A^b   
 
 
  Least-squares cycle  28   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -1127,7 +1127,7 @@
 
  Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
 
- Max. shift = 0.000 A for H19A^b       Max. dU = 0.000 for N17A^b  
+ Max. shift = 0.000 A for H20B        Max. dU = 0.000 for C19A^b   
 
 
  Least-squares cycle  29   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -1155,9 +1155,9 @@
 
      1     0.31568     0.00078     0.000    OSF
 
- Mean shift/esd =   0.000  Maximum =     0.001 for   y  Cu1      
+ Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
 
- Max. shift = 0.000 A for H20B        Max. dU = 0.000 for C18^a    
+ Max. shift = 0.000 A for C4        Max. dU = 0.000 for C19A^b     
 
 
  Least-squares cycle  30   Maximum vector length =  623   Memory required =     53 /   3134 /   271640
@@ -1187,7 +1187,7 @@
 
  Mean shift/esd =   0.000  Maximum =     0.000 for   y  Cu1      
 
- Max. shift = 0.000 A for H20B        Max. dU = 0.000 for C19A^b   
+ Max. shift = 0.000 A for C6        Max. dU = 0.000 for C18^a      
 
 
  Largest correlation matrix elements
@@ -1267,7 +1267,7 @@
    0.00330   0.00013  0.00010  0.00023    0.00000    0.00090  0.00096  0.00090  0.00074  0.00071  0.00072   0.00040
 
  C8          0.12062  0.50000  0.54208    0.50000    0.00777  0.02161  0.01829  0.00000  0.00077  0.00000   0.01589
-   0.00377   0.00018  0.00000  0.00032    0.00000    0.00115  0.00135  0.00123  0.00000  0.00098  0.00000   0.00054
+   0.00377   0.00018  0.00000  0.00032    0.00000    0.00115  0.00135  0.00123  0.00000  0.00097  0.00000   0.00054
 
  C9          0.11285  0.50000  0.88247    0.50000    0.01925  0.02329  0.01567  0.00000  0.00075  0.00000   0.01940
    0.00400   0.00020  0.00000  0.00033    0.00000    0.00145  0.00144  0.00122  0.00000  0.00107  0.00000   0.00058
@@ -1441,16 +1441,16 @@
 
      2   0   2       2614.69       1612.32       6.70       0.126       3.55
     -2   2   2        407.42        674.29       4.68       0.082       3.32
-     4   0   2        771.99        493.69       4.58       0.070       2.71
+     4   0   2        771.99        493.70       4.58       0.070       2.71
      1   7   2        106.57         20.59       4.38       0.014       2.19
      3   1   2        109.20        222.45       4.37       0.047       3.07
     -4   0   2         50.88         10.28       4.05       0.010       2.72
      2   6   0       1481.30       1080.03       4.00       0.104       2.85
      4   8   2        372.53        557.54       3.62       0.074       1.76
     -1   1   3        251.17        406.47       3.58       0.064       2.64
-    -4   8   2       1414.17       1077.30       3.56       0.103       1.76
-    -1   1   2       9676.23       7615.39       3.51       0.275       3.84
-    -5   7   1        256.04        389.42       3.44       0.062       1.91
+    -4   8   2       1414.16       1077.30       3.56       0.103       1.76
+    -1   1   2       9676.22       7615.39       3.52       0.275       3.84
+    -5   7   1        256.03        389.42       3.44       0.062       1.91
     -1   5   2       4944.08       3899.58       3.37       0.197       2.70
      8   0   3         65.70         17.76       3.36       0.013       1.51
      2  10   9       1256.97       1663.94       3.32       0.128       0.81
@@ -1459,36 +1459,36 @@
      2   4   1       2560.27       2039.43       3.25       0.142       3.52
    -13   3   7        508.90        704.36       3.24       0.084       0.80
      1   9   8         60.31        150.73       3.18       0.039       0.91
-     5   3   0        468.37        700.96       3.10       0.083       2.63
+     5   3   0        468.36        700.96       3.10       0.083       2.63
      6  12   8        481.67        676.93       3.10       0.082       0.80
-    13   1   3       1249.63        944.18       3.06       0.097       1.03
+    13   1   3       1249.62        944.18       3.06       0.097       1.03
     -6   4   2        732.94        963.78       3.02       0.098       1.90
     -2  10   3       1398.99       1753.53       2.99       0.132       1.50
-     2   0   4        910.72       1173.96       2.97       0.108       1.96
+     2   0   4        910.72       1173.97       2.97       0.108       1.96
     -1   1   7        495.58        355.51       2.96       0.059       1.16
     -6   6   3         26.90          2.83       2.94       0.005       1.56
     -2   4   2        759.64        996.21       2.92       0.099       2.82
     -6   0   4          4.21         41.27       2.91       0.020       1.56
      7   5   1         89.15        160.13       2.90       0.040       1.77
-     9   1   8        275.26        140.43       2.89       0.037       0.86
-    -2   8   2      13145.16      11059.18       2.80       0.331       1.94
-    -5   3   2       2331.20       2867.57       2.76       0.169       2.21
+     9   1   8        275.26        140.44       2.89       0.037       0.86
+    -2   8   2      13145.13      11059.18       2.80       0.331       1.94
+    -5   3   2       2331.20       2867.56       2.76       0.169       2.21
      3   5   3       1098.03        854.90       2.76       0.092       1.99
     -5   1   2        300.69        409.64       2.75       0.064       2.35
      5   3   3         34.38          6.70       2.72       0.008       1.89
      9   3   0        580.68        772.48       2.71       0.088       1.56
     -1   5   3        842.86        664.99       2.69       0.081       2.17
     -4   0   5       2956.07       2354.56       2.68       0.153       1.49
-     1   1   1       5590.79       4713.76       2.68       0.216       6.62
-     1  19   5        576.93        761.91       2.63       0.087       0.84
+     1   1   1       5590.78       4713.76       2.68       0.216       6.62
+     1  19   5        576.93        761.92       2.63       0.087       0.84
      4   2   4        222.01        149.97       2.57       0.039       1.74
-    -6   0   3       2888.69       3463.73       2.56       0.185       1.81
+    -6   0   3       2888.69       3463.74       2.56       0.185       1.81
     -7   7   1        172.45        247.89       2.56       0.050       1.60
-     4   0   0      16817.76      14207.24       2.55       0.375       3.64
-     1   5   3       2385.54       2000.47       2.52       0.141       2.16
-     5   9   0        493.75        374.06       2.51       0.061       1.68
+     4   0   0      16817.73      14207.23       2.55       0.375       3.64
+     1   5   3       2385.53       2000.47       2.52       0.141       2.16
+     5   9   0        493.75        374.05       2.51       0.061       1.68
     -6   8   3        170.92        247.94       2.50       0.050       1.43
-   -14   4   6        840.11       1048.10       2.50       0.102       0.81
+   -14   4   6        840.11       1048.11       2.50       0.102       0.81
 
 
 
@@ -1624,7 +1624,7 @@
  O20 -           Distance        Angles
  O20_$3    0.8396 (0.0075) 
  H20A      0.9944 (0.0198)   89.82 (3.41)
- H20B      0.9836 (0.0198)  165.30 (3.47) 104.89 (2.68)
+ H20B      0.9836 (0.0198)  165.30 (3.46) 104.89 (2.68)
                  O20             O20_$3        H20A         
 
 
@@ -1728,22 +1728,22 @@
       0.00: Generate ISOR restraints
       0.00: Analyse electron density
       0.00: Analyse other restraints etc.
-      0.03: Read intensity data, sort/merge etc.
-      0.01: Set up constraints
+      0.04: Read intensity data, sort/merge etc.
+      0.00: Set up constraints
       0.00: OSF, H-atoms from difference map
-      0.34: Set up l.s. refinement
-      0.00: Generate idealized H-atoms
-      0.72: Structure factors and derivatives
-      0.32: Sum l.s. matrices
+      0.20: Set up l.s. refinement
+      0.01: Generate idealized H-atoms
+      0.41: Structure factors and derivatives
+      0.23: Sum l.s. matrices
       0.00: Generate and apply antibumping restraints
-      0.02: Apply other restraints
-      1.12: Solve l.s. equations
+      0.04: Apply other restraints
+      0.94: Solve l.s. equations
       0.00: Generate HTAB table
-      0.16: Other dependent quantities, CIF, tables
-      0.01: Analysis of variance
-      0.05: Merge reflections for Fourier and .fcf
-      0.01: Fourier summations
-      0.02: Peaksearch
+      0.50: Other dependent quantities, CIF, tables
+      0.02: Analysis of variance
+      0.14: Merge reflections for Fourier and .fcf
+      0.02: Fourier summations
+      0.07: Peaksearch
       0.01: Analyse peaklist
 
  ** WARNING: These times are only approximate for multiple threads.
@@ -1753,5 +1753,5 @@
    SHELXL", Acta Cryst., C71, 3-8 (Open Access) if SHELXL proves useful.
 
  +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
- +  s             finished at 20:52:08   Total elapsed time:      2.81 secs  +
+ +  s             finished at 09:11:38   Total elapsed time:      2.69 secs  +
  +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++

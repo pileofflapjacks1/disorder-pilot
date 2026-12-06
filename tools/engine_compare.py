@@ -24,6 +24,11 @@ from iotbx import cif
 from cctbx import adptbx
 
 root, SHELXL, scratch = sys.argv[1], sys.argv[2], sys.argv[3]
+# Input source: ENGINE_SRC=work (default; deposited files in work/<id>) or tasks (tasks/<id>/truth.res, the deposited
+# model, and tasks/<id>/input/data.hkl, as the benchmark's reference refinement uses them).
+SRC = os.environ.get('ENGINE_SRC', 'work'); assert SRC in ('work', 'tasks')
+MODEL = lambda i: '%s/work/%s/model.res' % (root, i) if SRC == 'work' else '%s/tasks/%s/truth.res' % (root, i)
+HKL = lambda i: '%s/work/%s/data.hkl' % (root, i) if SRC == 'work' else '%s/tasks/%s/input/data.hkl' % (root, i)
 TOL = dict(R1=0.002, wR2=0.005, GooF=0.02, sigma=3.0, frac=0.95)
 
 
@@ -55,8 +60,20 @@ def shelx_hkl(src, dst):
     return s, ma.size()
 
 
+def wrap80(line):
+    """SHELX instruction lines may not exceed 80 characters. The benchmark's generated truth.res files have
+    unwrapped atom lines, which cctbx accepts. Split at token boundaries with SHELX's ' =' continuation; the
+    content is unchanged."""
+    if len(line) <= 79: return [line]
+    out, cur = [], ''
+    for t in line.split():
+        if cur and len(cur) + 1 + len(t) > 70: out.append(cur + ' ='); cur = '    ' + t
+        else: cur = (cur + ' ' + t) if cur else t
+    return out + [cur]
+
+
 def run_shelxl(i, wd):
-    text = open('%s/work/%s/model.res' % (root, i)).read()
+    text = open(MODEL(i)).read()
     lines = text.split('\n'); end = next(k for k, l in enumerate(lines) if X.keyword(l) == 'HKLF')
     body = []
     for l in lines[:end + 1]:
@@ -67,12 +84,12 @@ def run_shelxl(i, wd):
     k = next(k for k, l in enumerate(body) if X.keyword(l) == 'FVAR')
     body.insert(k, 'ACTA')
     if not any(X.keyword(l) in ('L.S.', 'CGLS') for l in body): body.insert(k, 'L.S. 30')
-    scale, nref = shelx_hkl('%s/work/%s/data.hkl' % (root, i), wd + '/s.hkl')
+    scale, nref = shelx_hkl(HKL(i), wd + '/s.hkl')
     if scale != 1:
         hk = next(k for k, l in enumerate(body) if X.keyword(l) == 'HKLF'); t = body[hk].split()
         if len(t) > 2: raise RuntimeError('HKLF already has a scale factor: ' + body[hk])
         body[hk] = 'HKLF %s %d' % (t[1], scale)
-    open(wd + '/s.ins', 'w').write('\n'.join(body) + '\nEND\n')
+    open(wd + '/s.ins', 'w').write('\n'.join(w for l in body for w in wrap80(l)) + '\nEND\n')
     p = subprocess.run([SHELXL, 's'], cwd=wd, capture_output=True, text=True, timeout=1800)
     lst = open(wd + '/s.lst').read() if os.path.exists(wd + '/s.lst') else p.stdout
     if not os.path.exists(wd + '/s.cif'): raise RuntimeError('SHELXL wrote no CIF: ' + p.stdout[-300:])
@@ -95,7 +112,7 @@ def run_shelxl(i, wd):
 
 
 def run_smtbx(i, wd):
-    r = X.refine(open('%s/work/%s/model.res' % (root, i)).read(), '%s/work/%s/data.hkl' % (root, i), wd + '/_m.res', cycles=40)
+    r = X.refine(open(MODEL(i)).read(), HKL(i), wd + '/_m.res', cycles=40)
     uc = r.xs.unit_cell(); atoms = {}
     for s in r.xs.scatterers():
         if s.scattering_type.upper() in ('H', 'D'): continue
@@ -108,7 +125,7 @@ def run_smtbx(i, wd):
 
 
 def compare(i):
-    bad = X.Model(open('%s/work/%s/model.res' % (root, i)).read()).unsupported()
+    bad = X.Model(open(MODEL(i)).read()).unsupported()
     if bad: raise RuntimeError('SKIPPED: instructions our pipeline rejects (%s), e.g. ABIN = solvent mask with no .fab' % ' '.join(bad))
     wd = os.path.join(scratch, i); shutil.rmtree(wd, ignore_errors=True); os.makedirs(wd)
     od = '%s/engine_compare/%s' % (root, i); os.makedirs(od, exist_ok=True)
